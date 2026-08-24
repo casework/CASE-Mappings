@@ -43,5 +43,5 @@ title: NSRL CASE UCO mapping
 |FileName|uco-observable.File|uco-observable.File.fileName|[NSRLFile mapping](NSRL-mapping-examples/NSRLFILE-mapping-example.md)||
 |FileSize|uco-observable.File OR uco-observable.ContentData|uco-observable.File.sizeInBytes (file system asserted) OR uco-observable.ContentData.sizeInBytes (actual)|[NSRLFile mapping](NSRL-mapping-examples/NSRLFILE-mapping-example.md)||
 |ProductCode|uco-core.Relationship|uco-core.Relationship.kindOfRelationship="contained-within" AND uco-core.Relationship.source=id of file object AND uco-core.Relationship.target=id of product object|[NSRLFile mapping](NSRL-mapping-examples/NSRLFILE-mapping-example.md)||
-|OpSystemCode|uco-core.Relationship|uco-core.Relationship.kindOfRelationship="RelevantTo" AND uco-core.Relationship.source=id of operating system object AND uco-core.Relationship.target=id of operating system object|[NSRLFile mapping](NSRL-mapping-examples/NSRLFILE-mapping-example.md)||
+|OpSystemCode|uco-core.Relationship|uco-core.Relationship.kindOfRelationship="RelevantTo" AND uco-core.Relationship.source=id of file object AND uco-core.Relationship.target=id of operating system object|[NSRLFile mapping](NSRL-mapping-examples/NSRLFILE-mapping-example.md)||
 |SpecialCode|NA (GAP)&#x1F534;||| Is this field actually used?
