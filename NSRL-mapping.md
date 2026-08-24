@@ -9,14 +9,14 @@ title: NSRL CASE UCO mapping
 
 |NSRL|CASE/UCO Class|CASE/UCO Property|Mapping Examples|CASE/UCO Example|
 |---|---|---|---|---|
-|MfgCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); NA (GAP)&#x1F534; (for NSRL local ID) (likely capture in ExternalID property bundle [#38](https://github.com/ucoProject/uco/issues/38))|[NSRLMfg mapping](NSRL-mapping-examples/NSRLMFG-mapping-example.md)||
+|MfgCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); closed upstream ([#38](https://github.com/ucoProject/uco/issues/38), UCO 0.4.0); mapping not restated|[NSRLMfg mapping](NSRL-mapping-examples/NSRLMFG-mapping-example.md)||
 |MfgName|uco-core.Identity|uco-core.Identity.name|[NSRLMfg mapping](NSRL-mapping-examples/NSRLMFG-mapping-example.md)||
 
 ## NSRLOS mapping
 
 |NSRL|CASE/UCO Class|CASE/UCO Property|Mapping Examples|CASE/UCO Example|
 |---|---|---|---|---|
-|OpSystemCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); NA (GAP)&#x1F534; (for NSRL local ID) (likely capture in ExternalID property bundle [#38](https://github.com/ucoProject/uco/issues/38))|[NSRLOS mapping](NSRL-mapping-examples/NSRLOS-mapping-example.md)||
+|OpSystemCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); closed upstream ([#38](https://github.com/ucoProject/uco/issues/38), UCO 0.4.0); mapping not restated|[NSRLOS mapping](NSRL-mapping-examples/NSRLOS-mapping-example.md)||
 |OpSystemName|uco-observable.CyberItem(Trace)|uco-observable.CyberItem(Trace).name|[NSRLOS mapping](NSRL-mapping-examples/NSRLOS-mapping-example.md)||
 |OpSystemVersion|uco-observable.OperatingSystem|uco-observable.OperatingSystem.version|[NSRLOS mapping](NSRL-mapping-examples/NSRLOS-mapping-example.md)||
 |MfgCode|uco-observable.OperatingSystem|uco-observable.OperatingSystem.manufacturer|[NSRLOS mapping](NSRL-mapping-examples/NSRLOS-mapping-example.md)||
@@ -25,7 +25,7 @@ title: NSRL CASE UCO mapping
 
 |NSRL|CASE/UCO Class|CASE/UCO Property|Mapping Examples|CASE/UCO Example|
 |---|---|---|---|---|
-|ProductCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); NA (GAP)&#x1F534; (for NSRL local ID) (likely capture in ExternalID property bundle [#38](https://github.com/ucoProject/uco/issues/38))|[NSRLProd mapping](NSRL-mapping-examples/NSRLProd-mapping-example.md)||
+|ProductCode|uco-core.UcoObject; NA (GAP)&#x1F534;|uco-core.UcoObject.id (for universal identification); closed upstream ([#38](https://github.com/ucoProject/uco/issues/38), UCO 0.4.0); mapping not restated|[NSRLProd mapping](NSRL-mapping-examples/NSRLProd-mapping-example.md)||
 |ProductName|uco-observable.CyberItem(Trace)|uco-observable.CyberItem(Trace).name|[NSRLProd mapping](NSRL-mapping-examples/NSRLProd-mapping-example.md)||
 |ProductVersion|uco-observable.Software|uco-observable.Software.version|[NSRLProd mapping](NSRL-mapping-examples/NSRLProd-mapping-example.md)||
 |OpSystemCode|uco-observable.Application|uco-observable.Application.operatingSystem|[NSRLProd mapping](NSRL-mapping-examples/NSRLProd-mapping-example.md)||
