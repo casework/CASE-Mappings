@@ -94,11 +94,11 @@ title: Cellebrite CASE UCO mapping
 |  -DeviceInfoRevision|_More information needed_|||
 |  -Factory Number|uco-observable.Device|uco-observable.Device.serialNumber||
 |  -Generic|_More information needed_|||
-|  -ICCID|NA (GAP)&#x1F534;|||
-|  -IMEI|NA (GAP)&#x1F534;|||
-|  -IMSI|NA (GAP)&#x1F534;|||
+|  -ICCID|closed upstream ([#34](https://github.com/ucoProject/uco/issues/34)); mapping not restated|||
+|  -IMEI|closed upstream ([#35](https://github.com/ucoProject/uco/issues/35)); mapping not restated|||
+|  -IMSI|closed upstream ([#33](https://github.com/ucoProject/uco/issues/33)); mapping not restated|||
 |  -Mock Locations Allowed|_More information needed_|||
-|  -MSISDN|NA (GAP)&#x1F534;|||
+|  -MSISDN|closed upstream ([#33](https://github.com/ucoProject/uco/issues/33)); mapping not restated|||
 |  -MSISDN Type|NA (GAP)&#x1F534;|||
 |  -Phone Activation Time|NA (GAP)&#x1F534;|||
 
@@ -265,8 +265,8 @@ title: Cellebrite CASE UCO mapping
 
 ## Identified Gaps
 
-- Mobile account properties (e.g. IMSI, MSISDN) ([#33](https://github.com/ucoProject/uco/issues/33))
-- SIM Card properties (e.g. ICCID) ([#34](https://github.com/ucoProject/uco/issues/34))
-- Mobile device specific properties (e.g. IMEI) ([#35](https://github.com/ucoProject/uco/issues/35))
+- Mobile account properties (e.g. IMSI, MSISDN) ([#33](https://github.com/ucoProject/uco/issues/33)) — closed 2019-07-02; mapping not restated
+- SIM Card properties (e.g. ICCID) ([#34](https://github.com/ucoProject/uco/issues/34)) — closed 2019-07-02; mapping not restated
+- Mobile device specific properties (e.g. IMEI) ([#35](https://github.com/ucoProject/uco/issues/35)) — closed 2019-07-02; mapping not restated
 - Android mobile device specific properties (e.g. AndroidID) ([#36](https://github.com/ucoProject/uco/issues/36))
 - Database row count ([#37](https://github.com/ucoProject/uco/issues/37))
